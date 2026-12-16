@@ -1,0 +1,11 @@
+streamlit>=1.40
+numpy>=1.26,<2.3
+scipy>=1.11
+opencv-python-headless>=4.9
+Pillow>=10.0
+nibabel>=5.2
+h5py>=3.10
+pandas>=2.1
+matplotlib>=3.8
+torch>=2.3
+huggingface_hub>=0.25
